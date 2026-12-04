@@ -55,3 +55,7 @@ CC-BY 4.0 (per Zenodo deposit).
 The paper-specific archival package, including the exact published PDF,
 checksums, citation metadata, reference audit, and provenance boundary, is at
 <https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof>.
+
+## Archived Gemini replication
+
+The [pinned Gemini replication package](https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof/tree/24acb0b158a360f05d3a56b199c2c5b1316e40a1/replications/2026-09-02-gemini-current-model) contains the released prompts, recorded responses, and instructions for reproducing the reported analysis offline with Python 3.10 or newer. The replay uses the recorded responses and requires no API access.
