@@ -24,6 +24,7 @@
         },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "url": "https://doi.org/10.5281/zenodo.18867693",
+        "mainEntityOfPage": "https://hermes-labs.ai/research/the-asymmetric-burden-of-proof",
         "identifier": [
           {
             "@type": "PropertyValue",
@@ -59,6 +60,7 @@
         },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "url": "https://doi.org/10.5281/zenodo.19042468",
+        "mainEntityOfPage": "https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes",
         "identifier": [
           {
             "@type": "PropertyValue",
@@ -94,6 +96,7 @@
         },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "url": "https://doi.org/10.5281/zenodo.21652316",
+        "mainEntityOfPage": "https://hermes-labs.ai/research/precise-records-unstable-meanings",
         "identifier": [
           {
             "@type": "PropertyValue",
@@ -129,6 +132,7 @@
         },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "url": "https://doi.org/10.5281/zenodo.21659633",
+        "mainEntityOfPage": "https://hermes-labs.ai/research/the-generative-horizon",
         "identifier": [
           {
             "@type": "PropertyValue",
@@ -164,6 +168,7 @@
         },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "url": "https://doi.org/10.5281/zenodo.21818564",
+        "mainEntityOfPage": "https://hermes-labs.ai/research/behavioral-canarying",
         "identifier": [
           {
             "@type": "PropertyValue",
@@ -199,6 +204,7 @@
         },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "url": "https://doi.org/10.5281/zenodo.21817243",
+        "mainEntityOfPage": "https://hermes-labs.ai/research/tool-differentia",
         "identifier": [
           {
             "@type": "PropertyValue",

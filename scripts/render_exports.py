@@ -177,6 +177,7 @@ def render_jsonld(data: dict) -> str:
                     "publisher": {"@type": "Organization", "name": "Zenodo"},
                     "license": license_reference(paper["license"]),
                     "url": doi_url,
+                    "mainEntityOfPage": paper["canonical_page"],
                     "identifier": [
                         {
                             "@type": "PropertyValue",
