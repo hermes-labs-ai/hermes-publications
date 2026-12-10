@@ -181,6 +181,20 @@ class PublicationExportTests(unittest.TestCase):
             "https://creativecommons.org/publicdomain/zero/1.0/",
         )
 
+    def test_jsonld_links_each_canonical_edition(self) -> None:
+        data = load_manifest(self.root / "publications.json")
+        jsonld = json.loads(rendered_outputs(data)["publications.jsonld"])
+        self.assertEqual(
+            {
+                entry["item"]["@id"]: entry["item"]["mainEntityOfPage"]
+                for entry in jsonld["itemListElement"]
+            },
+            {
+                f"https://doi.org/{paper['doi']}": paper["canonical_page"]
+                for paper in data["papers"]
+            },
+        )
+
     def test_jsonld_uses_concept_doi_as_identity_and_exposes_version_doi(self) -> None:
         data = load_manifest(self.root / "publications.json")
         item = json.loads(rendered_outputs(data)["publications.jsonld"])["itemListElement"][0]["item"]
