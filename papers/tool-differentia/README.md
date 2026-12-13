@@ -73,3 +73,15 @@ provenance boundary are at
 
 [LintLang](https://github.com/hermes-labs-ai/lintlang) implements H1.6, the
 reference behavior described here, as of release `v0.3.8`.
+
+<div lang="es">
+
+## Resumen en español
+
+**Tool Differentia. Análisis estático relacional de las descripciones de herramientas para agentes de IA**
+
+Esta nota técnica describe H1.6, una comprobación estática y determinista de LintLang que compara por pares los nombres y las descripciones de herramientas presentes en una misma entrada. Con un léxico finito de sinónimos en inglés, señala cuándo una o ambas herramientas carecen de términos que las distingan según el análisis. La nota deja abierta la pregunta de si un agente elegirá la herramienta correcta o mejorará su desempeño en una tarea.
+
+Resumen de la obra de Rolando Bosch (2026). [Edición en inglés](https://hermes-labs.ai/research/tool-differentia) · [DOI de la versión](https://doi.org/10.5281/zenodo.21820025).
+
+</div>

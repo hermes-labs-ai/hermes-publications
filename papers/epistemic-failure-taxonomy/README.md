@@ -69,3 +69,15 @@ The paper-specific archival package, including the exact published PDF,
 recovered manuscript and registry sources, checksums, citation metadata,
 reference audit, and provenance boundary, is at
 <https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes>.
+
+<div lang="es">
+
+## Resumen en español
+
+**Una taxonomía de los modos de fallo epistémico en grandes modelos de lenguaje**
+
+Esta prepublicación describe siete modos de fallo epistémico a partir de 1.461 experimentos controlados, realizados principalmente con GPT-4o. Examina cómo una respuesta puede parecer plausible y aun así distorsionar el grado de confianza que justifica la evidencia, el peso de las fuentes o la atribución de responsabilidad. Queda abierta la frecuencia de estos patrones en otros modelos.
+
+Resumen de la obra de Rolando Bosch (2026). [Edición en inglés](https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes) · [DOI de la versión](https://doi.org/10.5281/zenodo.19042469).
+
+</div>
