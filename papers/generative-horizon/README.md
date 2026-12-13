@@ -84,3 +84,15 @@ CC-BY 4.0 (per Zenodo deposit).
 
 The paper, accessible manuscript, citation metadata, checksums, and provenance
 boundary are at <https://github.com/hermes-labs-ai/the-generative-horizon>.
+
+<div lang="es">
+
+## Resumen en español
+
+**El horizonte generativo**
+
+Esta prepublicación propone un marco conceptual para entender cómo el historial de instrucciones, interacciones y registros condiciona lo que genera un modelo de lenguaje. Si una salida se conserva como contexto o memoria, puede influir en lo que se considera relevante o suficiente en pasos posteriores. El texto examina el alcance probatorio de los autoinformes de los modelos y propone conservar la procedencia y el grado de verificación de las interpretaciones que guían una acción.
+
+Resumen de la obra de Rolando Bosch (2026). [Edición en inglés](https://hermes-labs.ai/research/the-generative-horizon) · [DOI de la versión](https://doi.org/10.5281/zenodo.21659634).
+
+</div>

@@ -87,3 +87,15 @@ provenance boundary are at
 ## Supplementary evidence and operator worksheet
 
 The [pinned public evidence package](https://github.com/hermes-labs-ai/precise-records-unstable-meanings/tree/e2b3502a0b9e345e4599114dfbf5767471be157b/supplementary/telemetry-to-claim-public-v1.0.0) contains the frozen aggregate evidence, methods, and verification instructions. Use the [candidate-claim worksheet](https://github.com/hermes-labs-ai/precise-records-unstable-meanings/blob/e2b3502a0b9e345e4599114dfbf5767471be157b/supplementary/telemetry-to-claim-public-v1.0.0/operator-kit/CLAIM-WORKSHEET.md) to apply the Telemetry-to-Claim Gate to a proposed operational metric.
+
+<div lang="es">
+
+## Resumen en español
+
+**Registros precisos, significados inestables**
+
+Esta prepublicación examina qué afirmaciones respaldan los registros de un sistema de agentes de programación, a partir de una auditoría de doce semanas en un solo despliegue. Distingue las mediciones a nivel de registro de las inferencias sobre sesiones, tareas, resultados o fallos. El dossier público ofrece tablas agregadas, una hoja de trabajo y un verificador de coherencia.
+
+Resumen de la obra de Rolando Bosch (2026). [Edición en inglés](https://hermes-labs.ai/research/precise-records-unstable-meanings) · [DOI de la versión](https://doi.org/10.5281/zenodo.21652317).
+
+</div>

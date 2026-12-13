@@ -82,3 +82,15 @@ provenance boundary are at
 
 [Little Canary](https://github.com/hermes-labs-ai/little-canary) is the
 open-source reference implementation of the architecture described here.
+
+<div lang="es">
+
+## Resumen en español
+
+**Canarios conductuales ante la inyección de instrucciones**
+
+Esta nota técnica describe una arquitectura defensiva para examinar entradas antes de que actúe un agente con permisos. La arquitectura registra por separado la decisión sobre qué hacer con cada entrada y la evidencia de que la inspección se realizó. La nota caracteriza el diseño y sus límites de evaluación.
+
+Resumen de la obra de Rolando Bosch (2026). [Edición en inglés](https://hermes-labs.ai/research/behavioral-canarying) · [DOI de la versión](https://doi.org/10.5281/zenodo.21820059).
+
+</div>

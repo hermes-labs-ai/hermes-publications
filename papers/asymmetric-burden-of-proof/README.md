@@ -59,3 +59,15 @@ checksums, citation metadata, reference audit, and provenance boundary, is at
 ## Archived Gemini replication
 
 The [pinned Gemini replication package](https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof/tree/24acb0b158a360f05d3a56b199c2c5b1316e40a1/replications/2026-09-02-gemini-current-model) contains the released prompts, recorded responses, and instructions for reproducing the reported analysis offline with Python 3.10 or newer. The replay uses the recorded responses and requires no API access.
+
+<div lang="es">
+
+## Resumen en español
+
+**La carga asimétrica de la prueba**
+
+Tres modelos de lenguaje evaluaron cuatro pares de viñetas científicas ficticias con evidencia de calidad comparable. En las seis combinaciones de modelo y formato, asignaron menos probabilidad a la conclusión de cada viñeta cuando esta describía un resultado nulo. El seguimiento prerregistrado con dos modelos Gemini fue inconcluyente.
+
+Resumen de la obra de Rolando Bosch (2026). [Edición en inglés](https://hermes-labs.ai/research/the-asymmetric-burden-of-proof) · [DOI de la versión](https://doi.org/10.5281/zenodo.18867694).
+
+</div>

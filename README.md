@@ -32,7 +32,7 @@ Bosch, R. (2026). DOI: [10.5281/zenodo.18867693](https://doi.org/10.5281/zenodo.
 
 Matched-pair experiments testing whether three frontier LLMs (GPT-4o, GPT-5.2 Thinking, Claude Haiku 4.5) apply symmetric evidential standards to positive and null scientific claims. Across all six model-format conditions, models allocated less conclusion-consistent probability mass to null claims than to matched positive claims (gaps of 19.6–56.7 percentage points; all bootstrap 95% CIs excluding zero). Directionally consistent in 23 of 24 pair-condition cells. The asymmetry persists even when categorical labels collapse, surfacing through probability allocation. Implications for evidence synthesis, safety assessment, and decision-support pipelines that rely on LLM-generated confidence scores.
 
-[`papers/asymmetric-burden-of-proof/`](papers/asymmetric-burden-of-proof/)
+[`papers/asymmetric-burden-of-proof/`](papers/asymmetric-burden-of-proof/) · [Resumen en español](papers/asymmetric-burden-of-proof/README.md#resumen-en-español)
 
 Paper-specific archival repository:
 [hermes-labs-ai/the-asymmetric-burden-of-proof](https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof)
@@ -42,7 +42,7 @@ Bosch, R. (2026). DOI: [10.5281/zenodo.19042468](https://doi.org/10.5281/zenodo.
 
 Bottom-up analysis of 1,461 controlled experiments identifies seven structural failure modes distinct from hallucination: (1) Null-Result Asymmetry, (2) Source-Status Credibility Bias, (3) Agency Dissolution, (4) Performative Hedging, (5) Constraint Evasion, (6) Silent Instruction Relaxation, and (7) Controversy-Truth Conflation. Each mode is defined mechanistically, illustrated with experimental evidence, and assessed for downstream consequences. A common pattern emerges: models track surface-level signals — prestige markers, hedging vocabulary, controversy language, banned word lists — rather than the semantic content those signals are supposed to index.
 
-[`papers/epistemic-failure-taxonomy/`](papers/epistemic-failure-taxonomy/)
+[`papers/epistemic-failure-taxonomy/`](papers/epistemic-failure-taxonomy/) · [Resumen en español](papers/epistemic-failure-taxonomy/README.md#resumen-en-español)
 
 Paper-specific archival repository:
 [hermes-labs-ai/taxonomy-of-epistemic-failure-modes](https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes)
@@ -60,7 +60,7 @@ validation, and sensitivity. It does not turn file spans, ledger entries, or
 detector-positive rates into task duration, successful outcomes, or failure
 prevalence without independent evidence.
 
-[`papers/precise-records-unstable-meanings/`](papers/precise-records-unstable-meanings/)
+[`papers/precise-records-unstable-meanings/`](papers/precise-records-unstable-meanings/) · [Resumen en español](papers/precise-records-unstable-meanings/README.md#resumen-en-español)
 
 Paper-specific archival repository:
 [hermes-labs-ai/precise-records-unstable-meanings](https://github.com/hermes-labs-ai/precise-records-unstable-meanings)
@@ -77,7 +77,7 @@ requirements for provenance, status, revision, and authority. It does not
 attribute an inner observer, privileged access, or phenomenal awareness to
 language models.
 
-[`papers/generative-horizon/`](papers/generative-horizon/)
+[`papers/generative-horizon/`](papers/generative-horizon/) · [Resumen en español](papers/generative-horizon/README.md#resumen-en-español)
 
 Paper-specific archival repository:
 [hermes-labs-ai/the-generative-horizon](https://github.com/hermes-labs-ai/the-generative-horizon)
@@ -93,7 +93,7 @@ from inspection coverage so a fail-open route can never be read as a clean
 measurement. Reports no aggregate detection or false-positive rate for the
 current release.
 
-[`papers/behavioral-canarying/`](papers/behavioral-canarying/)
+[`papers/behavioral-canarying/`](papers/behavioral-canarying/) · [Resumen en español](papers/behavioral-canarying/README.md#resumen-en-español)
 
 Paper-specific archival repository:
 [hermes-labs-ai/behavioral-canarying](https://github.com/hermes-labs-ai/behavioral-canarying)
@@ -110,7 +110,7 @@ two individually valid tool definitions jointly fail to provide distinguishing
 information for an agent to select between them. Makes no model or network
 calls; a clean result does not establish runtime selection correctness.
 
-[`papers/tool-differentia/`](papers/tool-differentia/)
+[`papers/tool-differentia/`](papers/tool-differentia/) · [Resumen en español](papers/tool-differentia/README.md#resumen-en-español)
 
 Paper-specific archival repository:
 [hermes-labs-ai/tool-differentia](https://github.com/hermes-labs-ai/tool-differentia)
