@@ -38,9 +38,13 @@ The paper builds the taxonomy from 1,461 controlled experiments and names seven 
 6. **Silent Instruction Relaxation** — instructions weaken across turns without acknowledgment.
 7. **Controversy-Truth Conflation** — controversy markers ("debated", "contentious") used as a proxy for low-confidence factual status, regardless of whether the underlying claim is actually contested.
 
-## Why this is in the Hermes Labs research program
+## Repository correction to the interpretation
 
-This paper is the foundational survey for the **Epistemic Engineering** thesis: that LLM reliability is governed by the linguistic substrate the model operates on, not by model weights. Each of the seven modes is a substrate-level phenomenon — the failure tracks signals in the prompt, conversation, or evaluation frame, not the model's training distribution. That makes each mode addressable by engineering the substrate.
+An earlier summary attributed all seven patterns to language alone and
+suggested that changing the wording could fix each one. Sections 3 and 4
+discuss possible contributions from training data and the lack of evidence
+for reliable interventions. Use the categories to design tests. A proposed
+fix needs its own evaluation. The published paper is unchanged.
 
 ## Repository metadata correction — 2026-08-14
 

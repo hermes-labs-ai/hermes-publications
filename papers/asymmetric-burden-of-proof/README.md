@@ -26,15 +26,21 @@ We report matched-pair experiments testing whether large language models apply s
 
 ## Plain-language summary
 
-If you ask three frontier LLMs to evaluate two scientific vignettes that are identical except one concludes "we found an effect" and the other concludes "we found no effect," the models systematically credit the positive conclusion more than the null one. This holds even when the underlying evidence quality is held constant. The gap is large (up to 56.7 percentage points), it appears in 23 of 24 pair-condition cells, and it shows up in probability allocation even when the categorical labels are forced to be the same.
+In matched scientific vignettes, the models usually gave more probability
+to a positive conclusion than to an equally supported null conclusion.
+The direction held in 23 of 24 pair-condition cells. Some models used the
+same verbal label for nearly every answer, yet the probabilities still differed.
 
-This matters anywhere LLMs are used to summarize evidence, score safety claims, or rank confidence: the model is not neutral about which direction the evidence points. Null results — the kind that often anchor safety assessments — get a quieter hearing than they should.
+## Repository correction to the summary
+
+An earlier summary said the labels were forced to match and attributed the
+gap to language alone. The models chose their labels. The study measured
+their responses and could not isolate a cause or rule out training effects
+(§§3.2, 6.2 and 6.4). The published paper is unchanged.
 
 ## Why this is in the Hermes Labs research program
 
 The asymmetric-burden finding is one of the seven structural failure modes catalogued in the [Taxonomy paper](../epistemic-failure-taxonomy/) (mode 1: Null-Result Asymmetry). The two papers are best read together: this one is the matched-vignette experimental anchor, the Taxonomy is the broader bottom-up survey that places it among six related modes.
-
-This is also the empirical foundation for the **Epistemic Engineering** thesis: the asymmetry is a property of how the model interprets the linguistic frame of a claim, not of its underlying world model. Different framings of the same evidence yield different confidence outputs. That makes confidence outputs *substrate phenomena* — engineerable.
 
 ## Related software
 
