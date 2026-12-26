@@ -11,6 +11,7 @@
     <link rel="alternate" href="https://hermes-labs.ai/research/behavioral-canarying" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21818564" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21820059" title="Current version DOI" />
+    <link rel="related" href="https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/canary.ipynb" title="Notebook — Audit a routing decision" />
     <summary>Architecture note for an evidence-preserving prompt-injection detection interface; no aggregate accuracy claim for the current release.</summary>
     <author>
       <name>Rolando Bosch</name>
@@ -25,6 +26,7 @@
     <link rel="alternate" href="https://hermes-labs.ai/research/tool-differentia" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21817243" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21820025" title="Current version DOI" />
+    <link rel="related" href="https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb" title="Notebook — Rewrite two library tools" />
     <summary>Deterministic pre-runtime static-analysis technical note for LintLang H1.6; a clean result does not establish semantic distinguishability or runtime selection correctness.</summary>
     <author>
       <name>Rolando Bosch</name>
@@ -39,6 +41,7 @@
     <link rel="alternate" href="https://hermes-labs.ai/research/the-generative-horizon" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21659633" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21659634" title="Current version DOI" />
+    <link rel="related" href="https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb" title="Notebook — Trace a claim into memory" />
     <summary>Conceptual framework for model self-report, provenance, and recursive interpretive conditioning.</summary>
     <author>
       <name>Rolando Bosch</name>
@@ -53,6 +56,7 @@
     <link rel="alternate" href="https://hermes-labs.ai/research/precise-records-unstable-meanings" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21652316" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.21652317" title="Current version DOI" />
+    <link rel="related" href="https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/telemetry.ipynb" title="Notebook — Cap the gaps between events" />
     <summary>Empirical naturalistic audit of measurement validity in AI agent telemetry.</summary>
     <author>
       <name>Rolando Bosch</name>
@@ -67,6 +71,7 @@
     <link rel="alternate" href="https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.19042468" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.19042469" title="Current version DOI" />
+    <link rel="related" href="https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb" title="Notebook — Recount the appendix" />
     <summary>Empirical taxonomy derived from 1,461 controlled experiments.</summary>
     <author>
       <name>Rolando Bosch</name>
@@ -81,6 +86,7 @@
     <link rel="alternate" href="https://hermes-labs.ai/research/the-asymmetric-burden-of-proof" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.18867693" />
     <link rel="related" href="https://doi.org/10.5281/zenodo.18867694" title="Current version DOI" />
+    <link rel="related" href="https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/asymmetric.ipynb" title="Notebook — Compare matched claims" />
     <summary>Empirical matched-vignette study of null-result asymmetry.</summary>
     <author>
       <name>Rolando Bosch</name>

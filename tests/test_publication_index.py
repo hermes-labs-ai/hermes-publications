@@ -17,6 +17,12 @@ class PublicationIndexTests(unittest.TestCase):
     def tearDown(self) -> None:
         self.tempdir.cleanup()
 
+    def test_wrong_companion_fails(self) -> None:
+        path = self.root / "papers" / "tool-differentia" / "README.md"
+        text = path.read_text(encoding="utf-8").replace("differentia.ipynb", "canary.ipynb")
+        path.write_text(text, encoding="utf-8")
+        self.assertIn("tool-differentia: missing companion notebook", check(self.root))
+
     def test_current_index_passes(self) -> None:
         self.assertEqual(check(self.root), [])
 

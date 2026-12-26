@@ -4,23 +4,9 @@ Research publications from Hermes Labs on **applied epistemology and hermeneutic
 
 Public reading collection: https://hermes-labs.ai/research
 
-## Why this exists
-
-Hermes Labs treats AI reliability not as a math problem, but as a language problem. The name derives from the Greek messenger god Hermes — the root of hermeneutics, the study of interpretation. Two old questions from philosophy sit underneath the work:
-
-- **Epistemology** — how we know what is true. For an autonomous agent it's operational: when a model produces a claim, does it track reality, and how confidently? Hallucination, miscalibrated hedging, source-credibility bias, and null-result asymmetry are *epistemic* failures — the agent failing to know what it knows.
-
-- **Hermeneutics** — how meaning is interpreted and communicated. For an autonomous agent it's operational: when a model reads an instruction, context window, or tool description, what does it take it to mean — and does that meaning survive across turns, tools, and hand-offs? Silent instruction relaxation, multi-turn drift, and constraint evasion are *hermeneutic* failures — meaning failing to be preserved.
-
-Both are language questions.
-
-The Hermes Labs position: **the model is the substrate** — the trained system, the parameters, the capability ceiling. But **language is the operations layer** — the prompts, scaffolds, evals, memory layers, and audit surfaces running on top. The substrate is changeable in principle (fine-tuning, distillation, RLHF) and fixed in deployment. The operations layer is the lever — where deployed reliability is won or lost, and it's made of language.
-
-We call the discipline **Epistemic Engineering**: engineering an autonomous agent's epistemic and hermeneutic behavior — calibration, evidence handling, preservation of meaning — at the language operations layer. Mastering **Epistemic Engineering** means treating language as infrastructure. Hermes Labs publications focus on **applied epistemology and hermeneutics** in this sense: empirical studies of how agents fail epistemically and hermeneutically, and the **linguistic infrastructure** that closes those failures.
-
-## What this repo is
-
-A canonical, DOI-anchored index of Hermes Labs research. Each paper has a Zenodo deposit with a permanent DOI; this repository aggregates plain-language summaries, citation metadata, and cross-references to the open-source tools that operationalize each paper's findings.
+Read publications.json for each paper’s concept DOI, version DOI, archive,
+HTML edition and worked example. The notebook and its saved output are
+teaching resources. Keep their results separate from the findings of the paper.
 
 ## Publications
 
@@ -33,6 +19,10 @@ A canonical, DOI-anchored index of Hermes Labs research. Each paper has a Zenodo
 - **Headline finding:** 19.6–56.7 percentage-point asymmetry in conclusion-consistent probability mass between null and matched positive claims; consistent in 23/24 pair-condition cells.
 - **Folder:** papers/asymmetric-burden-of-proof/
 - **Archival repository:** https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof
+- **Read online:** https://hermes-labs.ai/research/the-asymmetric-burden-of-proof
+- **Teaching notebook:** Compare matched claims — https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/asymmetric.ipynb
+- **Saved output:** https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/asymmetric.txt
+- **Next step:** Replay the recorded responses with lm-eval — https://github.com/hermes-labs-ai/research-playground/tree/main/examples/gemini-lm-eval
 
 ### A Taxonomy of Epistemic Failure Modes in LLMs (2026)
 - **Authors:** Bosch, R.
@@ -43,6 +33,10 @@ A canonical, DOI-anchored index of Hermes Labs research. Each paper has a Zenodo
 - **Headline finding:** seven structural epistemic failure modes distinct from hallucination — Null-Result Asymmetry, Source-Status Credibility Bias, Agency Dissolution, Performative Hedging, Constraint Evasion, Silent Instruction Relaxation, Controversy-Truth Conflation.
 - **Folder:** papers/epistemic-failure-taxonomy/
 - **Archival repository:** https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes
+- **Read online:** https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes
+- **Teaching notebook:** Recount the appendix — https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb
+- **Saved output:** https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/taxonomy.txt
+- **Next step:** Inspect authored patterns with LintLang — https://github.com/hermes-labs-ai/lintlang
 
 ### Precise Records, Unstable Meanings (2026)
 - **Authors:** Bosch, R.
@@ -54,6 +48,10 @@ A canonical, DOI-anchored index of Hermes Labs research. Each paper has a Zenodo
 - **Method:** Telemetry-to-Claim Gate for provenance, analytical unit, construct, population, window, denominator, validation, and sensitivity.
 - **Folder:** papers/precise-records-unstable-meanings/
 - **Archival repository:** https://github.com/hermes-labs-ai/precise-records-unstable-meanings
+- **Read online:** https://hermes-labs.ai/research/precise-records-unstable-meanings
+- **Teaching notebook:** Cap the gaps between events — https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/telemetry.ipynb
+- **Saved output:** https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/telemetry.txt
+- **Next step:** Check a proposed metric with the claim worksheet — https://github.com/hermes-labs-ai/precise-records-unstable-meanings/blob/e2b3502a0b9e345e4599114dfbf5767471be157b/supplementary/telemetry-to-claim-public-v1.0.0/operator-kit/CLAIM-WORKSHEET.md
 
 ### The Generative Horizon (2026)
 - **Authors:** Bosch, R.
@@ -65,6 +63,10 @@ A canonical, DOI-anchored index of Hermes Labs research. Each paper has a Zenodo
 - **Evidence boundary:** a conceptual framework, not a claim of an inner observer, privileged access, phenomenal awareness, or empirical validation of its companion telemetry study.
 - **Folder:** papers/generative-horizon/
 - **Archival repository:** https://github.com/hermes-labs-ai/the-generative-horizon
+- **Read online:** https://hermes-labs.ai/research/the-generative-horizon
+- **Teaching notebook:** Trace a claim into memory — https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb
+- **Saved output:** https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/horizon.txt
+- **Next step:** Teach the lesson with a printable worksheet — https://hermes-labs.ai/research/the-generative-horizon/lesson
 
 ### Behavioral Canarying for Prompt Injection (2026)
 - **Authors:** Bosch, R.
@@ -76,6 +78,10 @@ A canonical, DOI-anchored index of Hermes Labs research. Each paper has a Zenodo
 - **Evidence boundary:** implementation evidence only; no aggregate detection or false-positive rate is claimed for the current release, and it does not claim invention of the general sacrificial-canary concept.
 - **Folder:** papers/behavioral-canarying/
 - **Archival repository:** https://github.com/hermes-labs-ai/behavioral-canarying
+- **Read online:** https://hermes-labs.ai/research/behavioral-canarying
+- **Teaching notebook:** Audit a routing decision — https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/canary.ipynb
+- **Saved output:** https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/canary.txt
+- **Next step:** Try the Little Canary admission example — https://github.com/hermes-labs-ai/little-canary/tree/main/examples/adoption
 - **Operationalizing tool repository:** https://github.com/hermes-labs-ai/little-canary
 
 ### Tool Differentia (2026)
@@ -88,6 +94,10 @@ A canonical, DOI-anchored index of Hermes Labs research. Each paper has a Zenodo
 - **Evidence boundary:** makes no model or network calls; a clean result does not establish semantic distinguishability or runtime tool-selection correctness.
 - **Folder:** papers/tool-differentia/
 - **Archival repository:** https://github.com/hermes-labs-ai/tool-differentia
+- **Read online:** https://hermes-labs.ai/research/tool-differentia
+- **Teaching notebook:** Rewrite two library tools — https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb
+- **Saved output:** https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/differentia.txt
+- **Next step:** Compare with LintLang H1.6 in the paper’s release — https://github.com/hermes-labs-ai/lintlang/releases/tag/v0.3.8
 - **Operationalizing tool repository:** https://github.com/hermes-labs-ai/lintlang
 
 ## How to cite

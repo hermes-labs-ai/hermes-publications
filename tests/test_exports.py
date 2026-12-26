@@ -32,6 +32,30 @@ class PublicationExportTests(unittest.TestCase):
         data = load_manifest(self.root / "publications.json")
         self.assertEqual(check_outputs(rendered_outputs(data), self.outputs()), [])
 
+    def test_examples_are_distinct_from_publication_identity(self) -> None:
+        data = load_manifest(self.root / "publications.json")
+        articles = json.loads(rendered_outputs(data)["publications.jsonld"])["itemListElement"]
+        for paper, entry in zip(data["papers"], articles, strict=True):
+            article = entry["item"]
+            self.assertEqual(article["sameAs"], paper["archive_repository"])
+            notebook = article["subjectOf"]
+            self.assertEqual(notebook["@type"], "LearningResource")
+            self.assertEqual(notebook["url"], paper["example"]["notebook"])
+            self.assertEqual(notebook["name"], paper["example"]["task"])
+
+    def test_mismatched_example_fails(self) -> None:
+        path = self.root / "publications.json"
+        data = load_manifest(path)
+        first, second = [p["example"] for p in data["papers"][:2]]
+        second["output"] = first["output"]
+        path.write_text(json.dumps(data), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "output does not match"):
+            load_manifest(path)
+        second["notebook"] = first["notebook"]
+        path.write_text(json.dumps(data), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "duplicate notebook"):
+            load_manifest(path)
+
     def test_stale_export_fails(self) -> None:
         data = load_manifest(self.root / "publications.json")
         path = self.root / "CITATION.bib"
@@ -148,6 +172,11 @@ class PublicationExportTests(unittest.TestCase):
                         "rel": "related",
                         "href": version_doi_url,
                         "title": "Current version DOI",
+                    },
+                    {
+                        "rel": "related",
+                        "href": paper["example"]["notebook"],
+                        "title": "Notebook — " + paper["example"]["task"],
                     },
                 ],
             )

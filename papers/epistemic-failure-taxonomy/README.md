@@ -1,6 +1,15 @@
 # A Taxonomy of Epistemic Failure Modes in Large Language Models
 
-Bosch, R. (2026). *Hermes Labs Working Paper.*
+**Which failures get overcounted?** Count the examples of hedging, then keep one example per failure mode. The share changes with the selection. The appendix cannot tell you how often models hedge in use.
+
+[Run in JupyterLite](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/hermes-labs-ai/research-playground/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb) · [View notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb) · [See the output](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/taxonomy.txt)
+
+Choose **Python (Pyodide)**, wait for **Idle**, then select **Run → Run All Cells**.
+[Inspect authored patterns with LintLang](https://github.com/hermes-labs-ai/lintlang). The static checks do not classify model behavior.
+
+[Read online](https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes) · [Version BibTeX](https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes/blob/main/CITATION.bib) · [All papers](../../)
+
+Bosch, R. (2026). *Zenodo preprint.*
 DOI: [10.5281/zenodo.19042468](https://doi.org/10.5281/zenodo.19042468)
 
 Current version DOI: [10.5281/zenodo.19042469](https://doi.org/10.5281/zenodo.19042469)
@@ -66,7 +75,7 @@ CC-BY 4.0 (per Zenodo deposit).
 ## Archival repository
 
 The paper-specific archival package, including the exact published PDF,
-recovered manuscript and registry sources, checksums, citation metadata,
+checksums, citation metadata,
 reference audit, and provenance boundary, is at
 <https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes>.
 

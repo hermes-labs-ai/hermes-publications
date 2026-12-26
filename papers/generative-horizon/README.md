@@ -1,5 +1,14 @@
 # The Generative Horizon
 
+**Can you still act on a summary?** Follow a claim from a log into a summary and then into memory. Its wording survives while its evidence disappears. Restore the verification field and decide what you would still need before acting. This is a constructed example.
+
+[Run in JupyterLite](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/hermes-labs-ai/research-playground/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb) · [View notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb) · [See the output](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/horizon.txt)
+
+Choose **Python (Pyodide)**, wait for **Idle**, then select **Run → Run All Cells**.
+[Teach the lesson with a printable worksheet](https://hermes-labs.ai/research/the-generative-horizon/lesson). To check whether named facts survive an edit, try [LangState](https://hermes-labs.ai/langstate).
+
+[Read online](https://hermes-labs.ai/research/the-generative-horizon) · [Version BibTeX](https://github.com/hermes-labs-ai/the-generative-horizon/blob/main/CITATION.bib) · [All papers](../../)
+
 **Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report**
 
 Bosch, R. (2026). *Zenodo preprint.*

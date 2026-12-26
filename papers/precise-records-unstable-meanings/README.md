@@ -1,5 +1,14 @@
 # Precise Records, Unstable Meanings
 
+**How long did the agent work?** A cap on long gaps removes most of the elapsed time in the TraceLab example. Try changing the cap. Neither total measures time spent working. The exercise uses public aggregates from the University of Washington’s SyFI Lab, separate from the paper’s deployment.
+
+[Run in JupyterLite](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/hermes-labs-ai/research-playground/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/telemetry.ipynb) · [View notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/telemetry.ipynb) · [See the output](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/telemetry.txt)
+
+Choose **Python (Pyodide)**, wait for **Idle**, then select **Run → Run All Cells**.
+[Check a proposed metric with the claim worksheet](https://github.com/hermes-labs-ai/precise-records-unstable-meanings/blob/e2b3502a0b9e345e4599114dfbf5767471be157b/supplementary/telemetry-to-claim-public-v1.0.0/operator-kit/CLAIM-WORKSHEET.md). For a separate exercise on missing grades, [check score coverage](https://github.com/hermes-labs-ai/research-playground/tree/main/examples/score-coverage).
+
+[Read online](https://hermes-labs.ai/research/precise-records-unstable-meanings) · [Version BibTeX](https://github.com/hermes-labs-ai/precise-records-unstable-meanings/blob/main/CITATION.bib) · [All papers](../../)
+
 **Measurement Validity and Unsupported Claims Derived from AI Agent Telemetry**
 
 Bosch, R. (2026). *Zenodo preprint.*

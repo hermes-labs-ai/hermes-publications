@@ -31,7 +31,7 @@ def fetch_record(doi: str, timeout: float) -> dict:
 def compare(paper: dict, record: dict, author_orcid: str) -> list[str]:
     metadata = record.get("metadata", {})
     creators = metadata.get("creators", [])
-    observed_orcids = {creator.get("orcid") for creator in creators}
+    author = next((c for c in creators if c.get("orcid") == author_orcid), {})
     expected = {
         "doi": paper["version_doi"],
         "concept_doi": paper["doi"],
@@ -40,6 +40,7 @@ def compare(paper: dict, record: dict, author_orcid: str) -> list[str]:
         "publication_type": paper["publication_type"],
         "license": paper["license"].lower(),
         "orcid": author_orcid,
+        "family_name": paper["citation_family_name"],
     }
     observed = {
         "doi": record.get("doi"),
@@ -48,7 +49,8 @@ def compare(paper: dict, record: dict, author_orcid: str) -> list[str]:
         "publication_date": metadata.get("publication_date"),
         "publication_type": (metadata.get("resource_type") or {}).get("subtype"),
         "license": (metadata.get("license") or {}).get("id", "").lower(),
-        "orcid": expected["orcid"] if expected["orcid"] in observed_orcids else None,
+        "orcid": author.get("orcid"),
+        "family_name": author.get("name", "").partition(",")[0],
     }
     return [
         f"{paper['slug']}: {field} expected {value!r}, got {observed[field]!r}"

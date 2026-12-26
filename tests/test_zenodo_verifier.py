@@ -22,12 +22,17 @@ class ZenodoVerifierTests(unittest.TestCase):
                 "publication_date": self.paper["publication_date"],
                 "resource_type": {"subtype": self.paper["publication_type"]},
                 "license": {"id": "cc-by-4.0"},
-                "creators": [{"orcid": self.orcid}],
+                "creators": [{"orcid": self.orcid, "name": "Bosch, Rolando"}],
             },
         }
 
     def test_matching_record_passes(self) -> None:
         self.assertEqual(compare(self.paper, self.record(), self.orcid), [])
+
+    def test_wrong_byline_with_matching_orcid_fails(self) -> None:
+        record = self.record()
+        record["metadata"]["creators"][0]["name"] = "Other, Rolando"
+        self.assertTrue(any("family_name" in error for error in compare(self.paper, record, self.orcid)))
 
     def test_title_drift_fails(self) -> None:
         record = self.record()

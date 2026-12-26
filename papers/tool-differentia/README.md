@@ -1,5 +1,14 @@
 # Tool Differentia
 
+**Could an agent pick the right tool?** Give one tool the word “print” and the other “ebooks”. Then try “Indigo” and “Lavender”. Both edits add unique words. Only the first tells a reader which tool to use. This toy check illustrates why a static pass cannot predict model choices.
+
+[Run in JupyterLite](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/hermes-labs-ai/research-playground/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb) · [View notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb) · [See the output](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/differentia.txt)
+
+Choose **Python (Pyodide)**, wait for **Idle**, then select **Run → Run All Cells**.
+[Compare with LintLang H1.6 in the paper’s release](https://github.com/hermes-labs-ai/lintlang/releases/tag/v0.3.8).
+
+[Read online](https://hermes-labs.ai/research/tool-differentia) · [Version BibTeX](https://github.com/hermes-labs-ai/tool-differentia/blob/main/CITATION.bib) · [All papers](../../)
+
 **Relational Static Analysis for AI Agent Tool Descriptions**
 
 Bosch, R. (2026). *Zenodo technical note.*
@@ -65,8 +74,7 @@ CC-BY 4.0 (per Zenodo deposit).
 
 ## Archival repository
 
-The paper, supplementary evidence package, citation metadata, checksums, and
-provenance boundary are at
+The published PDF, citation metadata, checksums, and source notes are at
 <https://github.com/hermes-labs-ai/tool-differentia>.
 
 ## Tool that operationalizes this note

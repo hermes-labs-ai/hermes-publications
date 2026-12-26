@@ -16,7 +16,7 @@
       "title": "The Asymmetric Burden of Proof: LLMs Show a Null-Result Asymmetry in a Matched-Vignette Benchmark",
       "short_title": "The Asymmetric Burden of Proof",
       "title_aliases": [],
-      "citation_family_name": "Bosch Rodriguez",
+      "citation_family_name": "Bosch",
       "doi": "10.5281/zenodo.18867693",
       "version_doi": "10.5281/zenodo.18867694",
       "publication_date": "2026-03-04",
@@ -25,7 +25,16 @@
       "evidence_role": "Empirical matched-vignette study of null-result asymmetry.",
       "citation_key": "bosch2026asymmetric",
       "canonical_page": "https://hermes-labs.ai/research/the-asymmetric-burden-of-proof",
-      "archive_repository": "https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof"
+      "archive_repository": "https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof",
+      "example": {
+        "task": "Compare matched claims",
+        "notebook": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/asymmetric.ipynb",
+        "output": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/asymmetric.txt",
+        "next_step": {
+          "label": "Replay the recorded responses with lm-eval",
+          "url": "https://github.com/hermes-labs-ai/research-playground/tree/main/examples/gemini-lm-eval"
+        }
+      }
     },
     {
       "slug": "epistemic-failure-taxonomy",
@@ -34,7 +43,7 @@
       "title_aliases": [
         "A Taxonomy of Epistemic Failure Modes in LLMs"
       ],
-      "citation_family_name": "Bosch Rodriguez",
+      "citation_family_name": "Bosch",
       "doi": "10.5281/zenodo.19042468",
       "version_doi": "10.5281/zenodo.19042469",
       "publication_date": "2026-03-15",
@@ -43,7 +52,16 @@
       "evidence_role": "Empirical taxonomy derived from 1,461 controlled experiments.",
       "citation_key": "bosch2026taxonomy",
       "canonical_page": "https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes",
-      "archive_repository": "https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes"
+      "archive_repository": "https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes",
+      "example": {
+        "task": "Recount the appendix",
+        "notebook": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb",
+        "output": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/taxonomy.txt",
+        "next_step": {
+          "label": "Inspect authored patterns with LintLang",
+          "url": "https://github.com/hermes-labs-ai/lintlang"
+        }
+      }
     },
     {
       "slug": "precise-records-unstable-meanings",
@@ -59,7 +77,16 @@
       "evidence_role": "Empirical naturalistic audit of measurement validity in AI agent telemetry.",
       "citation_key": "bosch2026preciserecords",
       "canonical_page": "https://hermes-labs.ai/research/precise-records-unstable-meanings",
-      "archive_repository": "https://github.com/hermes-labs-ai/precise-records-unstable-meanings"
+      "archive_repository": "https://github.com/hermes-labs-ai/precise-records-unstable-meanings",
+      "example": {
+        "task": "Cap the gaps between events",
+        "notebook": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/telemetry.ipynb",
+        "output": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/telemetry.txt",
+        "next_step": {
+          "label": "Check a proposed metric with the claim worksheet",
+          "url": "https://github.com/hermes-labs-ai/precise-records-unstable-meanings/blob/e2b3502a0b9e345e4599114dfbf5767471be157b/supplementary/telemetry-to-claim-public-v1.0.0/operator-kit/CLAIM-WORKSHEET.md"
+        }
+      }
     },
     {
       "slug": "generative-horizon",
@@ -75,7 +102,16 @@
       "evidence_role": "Conceptual framework for model self-report, provenance, and recursive interpretive conditioning.",
       "citation_key": "bosch2026generativehorizon",
       "canonical_page": "https://hermes-labs.ai/research/the-generative-horizon",
-      "archive_repository": "https://github.com/hermes-labs-ai/the-generative-horizon"
+      "archive_repository": "https://github.com/hermes-labs-ai/the-generative-horizon",
+      "example": {
+        "task": "Trace a claim into memory",
+        "notebook": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb",
+        "output": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/horizon.txt",
+        "next_step": {
+          "label": "Teach the lesson with a printable worksheet",
+          "url": "https://hermes-labs.ai/research/the-generative-horizon/lesson"
+        }
+      }
     },
     {
       "slug": "behavioral-canarying",
@@ -93,7 +129,16 @@
       "evidence_role": "Architecture note for an evidence-preserving prompt-injection detection interface; no aggregate accuracy claim for the current release.",
       "citation_key": "bosch2026behavioralcanarying",
       "canonical_page": "https://hermes-labs.ai/research/behavioral-canarying",
-      "archive_repository": "https://github.com/hermes-labs-ai/behavioral-canarying"
+      "archive_repository": "https://github.com/hermes-labs-ai/behavioral-canarying",
+      "example": {
+        "task": "Audit a routing decision",
+        "notebook": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/canary.ipynb",
+        "output": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/canary.txt",
+        "next_step": {
+          "label": "Try the Little Canary admission example",
+          "url": "https://github.com/hermes-labs-ai/little-canary/tree/main/examples/adoption"
+        }
+      }
     },
     {
       "slug": "tool-differentia",
@@ -109,7 +154,16 @@
       "evidence_role": "Deterministic pre-runtime static-analysis technical note for LintLang H1.6; a clean result does not establish semantic distinguishability or runtime selection correctness.",
       "citation_key": "bosch2026tooldifferentia",
       "canonical_page": "https://hermes-labs.ai/research/tool-differentia",
-      "archive_repository": "https://github.com/hermes-labs-ai/tool-differentia"
+      "archive_repository": "https://github.com/hermes-labs-ai/tool-differentia",
+      "example": {
+        "task": "Rewrite two library tools",
+        "notebook": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb",
+        "output": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/differentia.txt",
+        "next_step": {
+          "label": "Compare with LintLang H1.6 in the paper’s release",
+          "url": "https://github.com/hermes-labs-ai/lintlang/releases/tag/v0.3.8"
+        }
+      }
     }
   ]
 }

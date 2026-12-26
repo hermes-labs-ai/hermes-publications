@@ -1,5 +1,14 @@
 # The Asymmetric Burden of Proof
 
+**Would you weigh a null result differently?** Omit “Mineral Compound 44-B” and watch the average shift. In the full Gemini follow-up the gaps point in opposite directions and both results are inconclusive. This replay uses archived summaries, separate from the original benchmark.
+
+[Run in JupyterLite](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/hermes-labs-ai/research-playground/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/asymmetric.ipynb) · [View notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/asymmetric.ipynb) · [See the output](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/asymmetric.txt)
+
+Choose **Python (Pyodide)**, wait for **Idle**, then select **Run → Run All Cells**.
+[Replay the recorded responses with lm-eval](https://github.com/hermes-labs-ai/research-playground/tree/main/examples/gemini-lm-eval).
+
+[Read online](https://hermes-labs.ai/research/the-asymmetric-burden-of-proof) · [Version BibTeX](https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof/blob/main/CITATION.bib) · [All papers](../../)
+
 **LLMs Show a Null-Result Asymmetry in a Matched-Vignette Benchmark**
 
 Bosch, R. (2026). *Hermes Labs Working Paper.*
@@ -27,10 +36,12 @@ The asymmetric-burden finding is one of the seven structural failure modes catal
 
 This is also the empirical foundation for the **Epistemic Engineering** thesis: the asymmetry is a property of how the model interprets the linguistic frame of a claim, not of its underlying world model. Different framings of the same evidence yield different confidence outputs. That makes confidence outputs *substrate phenomena* — engineerable.
 
-## Tools that operationalize this finding
+## Related software
 
-- [hermes-rubric](https://github.com/hermes-labs-ai/hermes-rubric) — evidence-first structured scoring. The rubric forces explicit evidence citations before any number is produced, and its hedge mechanism is calibrated against modes including Null-Result Asymmetry. Cohen's κ = 0.629 cross-model on 96 paired runs.
-- [hermeneutic](https://github.com/hermes-labs-ai/hermeneutic) — AI overclaim gate. Catches drift in outgoing assistant drafts, including the completion-with-quantifier pattern that surfaces this asymmetry in operational pipelines.
+[Hermes Rubric](https://github.com/hermes-labs-ai/hermes-rubric) records evidence
+for a score. [Hermeneutic](https://github.com/hermes-labs-ai/hermeneutic)
+checks drafts for overclaims. Neither tool establishes whether a model treats
+positive and null results symmetrically.
 
 ## Citation
 

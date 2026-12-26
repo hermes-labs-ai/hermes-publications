@@ -38,6 +38,12 @@
           }
         ],
         "sameAs": "https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof",
+        "subjectOf": {
+          "@type": "LearningResource",
+          "learningResourceType": "Jupyter notebook",
+          "name": "Compare matched claims",
+          "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/asymmetric.ipynb"
+        },
         "description": "Empirical matched-vignette study of null-result asymmetry."
       }
     },
@@ -74,6 +80,12 @@
           }
         ],
         "sameAs": "https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes",
+        "subjectOf": {
+          "@type": "LearningResource",
+          "learningResourceType": "Jupyter notebook",
+          "name": "Recount the appendix",
+          "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb"
+        },
         "description": "Empirical taxonomy derived from 1,461 controlled experiments."
       }
     },
@@ -110,6 +122,12 @@
           }
         ],
         "sameAs": "https://github.com/hermes-labs-ai/precise-records-unstable-meanings",
+        "subjectOf": {
+          "@type": "LearningResource",
+          "learningResourceType": "Jupyter notebook",
+          "name": "Cap the gaps between events",
+          "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/telemetry.ipynb"
+        },
         "description": "Empirical naturalistic audit of measurement validity in AI agent telemetry."
       }
     },
@@ -146,6 +164,12 @@
           }
         ],
         "sameAs": "https://github.com/hermes-labs-ai/the-generative-horizon",
+        "subjectOf": {
+          "@type": "LearningResource",
+          "learningResourceType": "Jupyter notebook",
+          "name": "Trace a claim into memory",
+          "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb"
+        },
         "description": "Conceptual framework for model self-report, provenance, and recursive interpretive conditioning."
       }
     },
@@ -182,6 +206,12 @@
           }
         ],
         "sameAs": "https://github.com/hermes-labs-ai/behavioral-canarying",
+        "subjectOf": {
+          "@type": "LearningResource",
+          "learningResourceType": "Jupyter notebook",
+          "name": "Audit a routing decision",
+          "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/canary.ipynb"
+        },
         "description": "Architecture note for an evidence-preserving prompt-injection detection interface; no aggregate accuracy claim for the current release."
       }
     },
@@ -218,6 +248,12 @@
           }
         ],
         "sameAs": "https://github.com/hermes-labs-ai/tool-differentia",
+        "subjectOf": {
+          "@type": "LearningResource",
+          "learningResourceType": "Jupyter notebook",
+          "name": "Rewrite two library tools",
+          "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb"
+        },
         "description": "Deterministic pre-runtime static-analysis technical note for LintLang H1.6; a clean result does not establish semantic distinguishability or runtime selection correctness."
       }
     }

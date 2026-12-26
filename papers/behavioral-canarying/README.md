@@ -1,5 +1,14 @@
 # Behavioral Canarying for Prompt Injection
 
+**Was every allowed request checked?** Two requests can both say `allow` even when one inspection stopped early. Compare receipts A and B, then decide which request your policy should admit. This simulated queue illustrates coverage, without estimating detection accuracy.
+
+[Run in JupyterLite](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/hermes-labs-ai/research-playground/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/canary.ipynb) · [View notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/canary.ipynb) · [See the output](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/replay/expected/canary.txt)
+
+Choose **Python (Pyodide)**, wait for **Idle**, then select **Run → Run All Cells**.
+[Try the Little Canary admission example](https://github.com/hermes-labs-ai/little-canary/tree/main/examples/adoption).
+
+[Read online](https://hermes-labs.ai/research/behavioral-canarying) · [Version BibTeX](https://github.com/hermes-labs-ai/behavioral-canarying/blob/main/CITATION.bib) · [All papers](../../)
+
 **Powerless Model Probes with Explicit Coverage Semantics**
 
 Bosch, R. (2026). *Zenodo technical note.*
@@ -74,8 +83,7 @@ CC-BY 4.0 (per Zenodo deposit).
 
 ## Archival repository
 
-The paper, supplementary evidence package, citation metadata, checksums, and
-provenance boundary are at
+The published PDF, citation metadata, checksums, and source notes are at
 <https://github.com/hermes-labs-ai/behavioral-canarying>.
 
 ## Tool that operationalizes this note

@@ -28,6 +28,7 @@ class Paper:
     doi: str
     version_doi: str
     family_name: str
+    notebook: str
 
 
 DOI_PATTERN = re.compile(r"10\.5281/zenodo\.\d+")
@@ -48,6 +49,7 @@ def load_papers(root: Path) -> dict[str, Paper]:
             doi=entry["doi"],
             version_doi=entry["version_doi"],
             family_name=entry["citation_family_name"],
+            notebook=entry["example"]["notebook"],
         )
     if not papers:
         raise ValueError("publications manifest contains no papers")
@@ -140,6 +142,11 @@ def check(root: Path = ROOT) -> list[str]:
                 errors.append(
                     f"{surface_name}: missing current version DOI {paper.version_doi}"
                 )
+        preferred = paper_cff.partition("\npreferred-citation:\n")[2]
+        if f'family-names: "{paper.family_name}"' not in preferred:
+            errors.append(f"{slug}: preferred author differs from the deposit")
+        if paper.notebook not in paper_readme:
+            errors.append(f"{slug}: missing companion notebook")
         if paper.title not in paper_cff:
             errors.append(f"{cff_path.relative_to(root)}: missing canonical title")
 
@@ -148,6 +155,8 @@ def check(root: Path = ROOT) -> list[str]:
             if section is None:
                 errors.append(f"{surface_name}: missing publication section for {paper.label}")
                 continue
+            if paper.notebook not in section:
+                errors.append(f"{surface_name}: {slug} missing companion notebook")
             if dois(section) != {paper.doi} or f"papers/{slug}/" not in section:
                 expected_section_dois = {paper.doi, paper.version_doi}
                 if dois(section) == expected_section_dois and f"papers/{slug}/" in section:

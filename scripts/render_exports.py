@@ -37,6 +37,7 @@ REQUIRED_PAPER_FIELDS = {
     "citation_key",
     "canonical_page",
     "archive_repository",
+    "example",
 }
 PUBLICATION_TYPE_LABELS = {
     "preprint": "Preprint",
@@ -77,6 +78,7 @@ def load_manifest(path: Path = MANIFEST) -> dict:
 
     seen_slugs: set[str] = set()
     seen_dois: set[str] = set()
+    seen_notebooks: set[str] = set()
     seen_keys: set[str] = set()
     for position, paper in enumerate(papers, start=1):
         missing = REQUIRED_PAPER_FIELDS - set(paper)
@@ -84,6 +86,31 @@ def load_manifest(path: Path = MANIFEST) -> dict:
             raise ValueError(f"paper {position} missing fields: {sorted(missing)}")
         if not isinstance(paper["title_aliases"], list):
             raise ValueError(f"paper {position} title_aliases must be a list")
+        example = paper["example"]
+        if not isinstance(example, dict) or not isinstance(example.get("notebook"), str):
+            raise ValueError(f"missing notebook for {paper['slug']}")
+        notebook = example["notebook"]
+        match = re.fullmatch(
+            r"https://github\.com/hermes-labs-ai/research-playground/blob/"
+            r"([a-f0-9]{40})/notebooks/([a-z0-9_-]+)\.ipynb",
+            notebook,
+        )
+        if not match or match[2] in seen_notebooks:
+            raise ValueError(f"invalid or duplicate notebook: {notebook}")
+        seen_notebooks.add(match[2])
+        expected_output = notebook.removesuffix(f"notebooks/{match[2]}.ipynb") + (
+            f"replay/expected/{match[2]}.txt"
+        )
+        if example.get("output") != expected_output:
+            raise ValueError(f"output does not match notebook: {notebook}")
+        step = example.get("next_step")
+        if (
+            not isinstance(step, dict)
+            or not isinstance(example.get("task"), str) or not example["task"].strip()
+            or not isinstance(step.get("label"), str) or not step["label"].strip()
+            or not isinstance(step.get("url"), str) or not step["url"].startswith("https://")
+        ):
+            raise ValueError(f"invalid worked example for {paper['slug']}")
         publication_date = paper["publication_date"]
         if not isinstance(publication_date, str) or not re.fullmatch(
             r"\d{4}-\d{2}-\d{2}", publication_date
@@ -191,6 +218,12 @@ def render_jsonld(data: dict) -> str:
                         },
                     ],
                     "sameAs": paper["archive_repository"],
+                    "subjectOf": {
+                        "@type": "LearningResource",
+                        "learningResourceType": "Jupyter notebook",
+                        "name": paper["example"]["task"],
+                        "url": paper["example"]["notebook"],
+                    },
                     "description": paper["evidence_role"],
                 },
             }
@@ -239,6 +272,15 @@ def render_atom(data: dict) -> str:
                 "rel": "related",
                 "href": version_doi_url,
                 "title": "Current version DOI",
+            },
+        )
+        ET.SubElement(
+            entry,
+            atom_tag("link"),
+            {
+                "rel": "related",
+                "href": paper["example"]["notebook"],
+                "title": "Notebook — " + paper["example"]["task"],
             },
         )
         ET.SubElement(entry, atom_tag("summary")).text = paper["evidence_role"]
