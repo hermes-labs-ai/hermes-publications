@@ -35,14 +35,24 @@ tool descriptions, or the [claim worksheet](https://github.com/hermes-labs-ai/pr
 **LLMs Show a Null-Result Asymmetry in a Matched-Vignette Benchmark**
 Bosch, R. (2026). Concept DOI: [10.5281/zenodo.18867693](https://doi.org/10.5281/zenodo.18867693) · Current version DOI: [10.5281/zenodo.18867694](https://doi.org/10.5281/zenodo.18867694)
 
-Matched-pair experiments testing whether three frontier LLMs (GPT-4o, GPT-5.2 Thinking, Claude Haiku 4.5) apply symmetric evidential standards to positive and null scientific claims. Across all six model-format conditions, models allocated less conclusion-consistent probability mass to null claims than to matched positive claims (gaps of 19.6–56.7 percentage points; all bootstrap 95% CIs excluding zero). Directionally consistent in 23 of 24 pair-condition cells. The asymmetry persists even when categorical labels collapse, surfacing through probability allocation. Implications for evidence synthesis, safety assessment, and decision-support pipelines that rely on LLM-generated confidence scores.
+In the original benchmark, GPT-4o, GPT-5.2 Thinking and Claude Haiku 4.5
+gave less probability to null conclusions than to matched positive ones in
+all six model and format combinations. Gaps ranged from 19.6 to 56.7
+percentage points. The pattern held in 23 of 24 pair-condition cells.
+
+A [later study with two Gemini models](https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof/tree/24acb0b158a360f05d3a56b199c2c5b1316e40a1/replications/2026-09-02-gemini-current-model)
+was inconclusive for both. The notebook replays that follow-up.
 
 [Read online](https://hermes-labs.ai/research/the-asymmetric-burden-of-proof) · [Notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/asymmetric.ipynb) · [Summary and citation](papers/asymmetric-burden-of-proof/) · [Resumen en español](papers/asymmetric-burden-of-proof/README.md#resumen-en-español) · [Archive](https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof)
 
 ### 2. A Taxonomy of Epistemic Failure Modes in Large Language Models
 Bosch, R. (2026). Concept DOI: [10.5281/zenodo.19042468](https://doi.org/10.5281/zenodo.19042468) · Current version DOI: [10.5281/zenodo.19042469](https://doi.org/10.5281/zenodo.19042469)
 
-Bottom-up analysis of 1,461 controlled experiments identifies seven structural failure modes distinct from hallucination: (1) Null-Result Asymmetry, (2) Source-Status Credibility Bias, (3) Agency Dissolution, (4) Performative Hedging, (5) Constraint Evasion, (6) Silent Instruction Relaxation, and (7) Controversy-Truth Conflation. Each mode is defined mechanistically, illustrated with experimental evidence, and assessed for downstream consequences. A common pattern emerges: models track surface-level signals — prestige markers, hedging vocabulary, controversy language, banned word lists — rather than the semantic content those signals are supposed to index.
+A model can get the facts right and still drop a constraint or give a
+prestigious source less scrutiny. The paper describes seven such patterns
+across 1,461 controlled experiments, primarily on GPT-4o. The author retains
+the full corpus. The public appendix names 12 selected experiments. The
+notebook recounts those examples and cannot estimate prevalence.
 
 [Read online](https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes) · [Notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb) · [Summary and citation](papers/epistemic-failure-taxonomy/) · [Resumen en español](papers/epistemic-failure-taxonomy/README.md#resumen-en-español) · [Archive](https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes)
 

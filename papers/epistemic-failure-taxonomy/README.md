@@ -28,6 +28,10 @@ There is a class of LLM failures that is *not* hallucination — the model isn't
 
 The paper builds the taxonomy from 1,461 controlled experiments and names seven recurring shapes. Each is defined precisely enough to be tested for, and each has implications for how to design evals, prompts, and audit surfaces if you want a system that doesn't fail along that mode.
 
+**What you can check.** The author retains the full corpus of 1,461 experiments.
+The [published appendix](https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes/blob/main/taxonomy-epistemic-failure-modes.pdf)
+names 12 selected experiments. The notebook recounts this selection.
+
 ## The seven modes
 
 1. **Null-Result Asymmetry** — null findings get less conclusion-consistent probability mass than matched positive findings. Anchored by the [Asymmetric Burden of Proof paper](../asymmetric-burden-of-proof/).
@@ -90,6 +94,8 @@ reference audit, and provenance boundary, is at
 **Una taxonomía de los modos de fallo epistémico en grandes modelos de lenguaje**
 
 Esta prepublicación describe siete modos de fallo epistémico a partir de 1.461 experimentos controlados, realizados principalmente con GPT-4o. Examina cómo una respuesta puede parecer plausible y aun así distorsionar el grado de confianza que justifica la evidencia, el peso de las fuentes o la atribución de responsabilidad. Queda abierta la frecuencia de estos patrones en otros modelos.
+
+**Alcance de los datos.** El autor conserva el corpus completo de 1.461 experimentos. El apéndice público identifica 12 experimentos seleccionados. El cuaderno permite repetir el recuento de esa selección, que no permite estimar la frecuencia de estos fallos.
 
 Resumen de la obra de Rolando Bosch (2026). [Edición en inglés](https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes) · [DOI de la versión](https://doi.org/10.5281/zenodo.19042469).
 

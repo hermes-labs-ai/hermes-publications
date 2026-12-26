@@ -31,6 +31,7 @@ We call the discipline **Epistemic Engineering**: engineering an autonomous agen
 - **Current version DOI:** 10.5281/zenodo.18867694
 - **Subject:** matched-pair benchmark for null-result reasoning in LLMs (GPT-4o, GPT-5.2 Thinking, Claude Haiku 4.5)
 - **Headline finding:** 19.6–56.7 percentage-point asymmetry in conclusion-consistent probability mass between null and matched positive claims; consistent in 23/24 pair-condition cells.
+- **Follow-up:** The notebook uses the later Gemini study. Its preregistered results were inconclusive for both models.
 - **Folder:** papers/asymmetric-burden-of-proof/
 - **Archival repository:** https://github.com/hermes-labs-ai/the-asymmetric-burden-of-proof
 - **Read online:** https://hermes-labs.ai/research/the-asymmetric-burden-of-proof
@@ -45,6 +46,7 @@ We call the discipline **Epistemic Engineering**: engineering an autonomous agen
 - **Current version DOI:** 10.5281/zenodo.19042469
 - **Subject:** bottom-up taxonomy from 1,461 controlled experiments
 - **Headline finding:** seven structural epistemic failure modes distinct from hallucination — Null-Result Asymmetry, Source-Status Credibility Bias, Agency Dissolution, Performative Hedging, Constraint Evasion, Silent Instruction Relaxation, Controversy-Truth Conflation.
+- **Evidence boundary:** The author retains the full corpus. The public appendix and notebook cover 12 selected experiments and do not establish prevalence.
 - **Folder:** papers/epistemic-failure-taxonomy/
 - **Archival repository:** https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes
 - **Read online:** https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes
